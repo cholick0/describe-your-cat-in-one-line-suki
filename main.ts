@@ -5,7 +5,7 @@ import { join } from "node:path";
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters,
 // not only white space, and read as one line.
 const ENTRY =
-  "Suki, a tabby with one permanently folded ear, brings in one dry leaf every night at 9:40, drops it in my left shoe, then sits staring until I say thank you.";
+  "Suki, a tabby with one ear folded flat, brings in one dry leaf at 9:40 every night, drops it in my left shoe, then sits staring until I thank her for it.";
 
 function fail(message: string): never {
   throw new Error(`gate validation failed: ${message}`);

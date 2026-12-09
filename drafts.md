@@ -39,3 +39,16 @@ staring behaviour, and criterion 4 with humour that comes from the owner's oblig
 to say thank you — not from a stock cat joke. It avoids the saturated patterns
 (keyboard-sitting, 4 a.m. zoomies, box-sitting, cup-knocking, laptop/paperweight jobs,
 push-under-furniture retrieval).
+
+## Revision after first test
+
+First-test line (157 chars): "Suki, a tabby with one permanently folded ear, brings in one dry leaf every night at 9:40, drops it in my left shoe, then sits staring until I say thank you."
+
+Revised line (153 chars): "Suki, a tabby with one ear folded flat, brings in one dry leaf at 9:40 every night, drops it in my left shoe, then sits staring until I thank her for it."
+
+Why: "one ear folded flat" is a picture, where "permanently folded" was an abstraction;
+"thank her for it" sharpens the joke — the leaf is a gift and gratitude is owed for it,
+which is the truth of living with a cat that brings offerings. Every exact detail
+(tabby, flat ear, one dry leaf, 9:40, left shoe, sitting stare) survives, and the
+shorter text also helps the smaller-text tie-break. The committed test output under
+`out/` was removed from tracking at the same time; the grader runs the program fresh.
